@@ -1,0 +1,5 @@
+{
+  "name": "MathViz 3D",
+  "description": "3D визуализация математических и геометрических формул в реальном времени.",
+  "requestFramePermissions": []
+}
